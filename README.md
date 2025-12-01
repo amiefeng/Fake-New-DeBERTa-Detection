@@ -1,4 +1,4 @@
-# Fake-New-DeBERTa-Detection
+# Fake-News-DeBERTa-Detection
 
 A base implementation of the DeBERTa model in order to solve the NLP problem of determining whether a news article is fake news or true news. 
 
